@@ -1,0 +1,21 @@
+
+# Node.js
+node_modules/
+dist/
+.env
+.env.*
+
+# Java / Maven
+target/
+*.class
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Local database credentials
+application-local.properties
+application-secret.properties

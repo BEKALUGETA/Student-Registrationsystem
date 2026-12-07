@@ -1,0 +1,154 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+.app-container {
+  max-width: 1200px;
+  margin: 35px auto;
+  padding: 25px;
+}
+
+h1 {
+  color: #1e40af;
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 35px;
+}
+
+h2 {
+  color: #1e3a8a;
+  margin-bottom: 20px;
+}
+
+h3 {
+  color: #2563eb;
+  margin: 20px 0;
+}
+
+/* Registration Form */
+.student-form {
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  margin: 25px 0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+  border-top: 5px solid #2563eb;
+}
+
+.student-form input {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  margin: 14px 0;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+.student-form input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+button {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.student-form button {
+  background: #2563eb;
+  color: white;
+  margin: 8px 8px 0 0;
+}
+
+.student-form button:hover {
+  background: #1d4ed8;
+}
+
+/* Students Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+th,
+td {
+  padding: 15px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+}
+
+th {
+  background: #1e40af;
+  color: white;
+}
+
+tbody tr:hover {
+  background: #eff6ff;
+}
+
+/* Edit and Delete Buttons */
+td button {
+  margin: 3px;
+  color: white;
+}
+
+td button:first-child {
+  background: #16a34a;
+}
+
+td button:first-child:hover {
+  background: #15803d;
+}
+
+td button:last-child {
+  background: #dc2626;
+}
+
+td button:last-child:hover {
+  background: #b91c1c;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Mobile Design */
+@media (max-width: 600px) {
+  .app-container {
+    padding: 12px;
+    margin: 15px auto;
+    overflow-x: auto;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  .student-form {
+    padding: 18px;
+  }
+
+  table {
+    min-width: 650px;
+  }
+}
